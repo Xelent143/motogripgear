@@ -1,0 +1,22 @@
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://motogripgear.com/sitemap.xml
+Sitemap: https://motogripgear.com/sitemap-core.xml
+Sitemap: https://motogripgear.com/sitemap-products.xml
+Sitemap: https://motogripgear.com/sitemap-blog.xml
+Sitemap: https://motogripgear.com/sitemap-images.xml
+
+# Disallow user-generated content to prevent scraping
+Disallow: /account/
+Disallow: /checkout/
+Disallow: /cart/
+Disallow: /search?
+
+# Disallow admin/API endpoints
+Disallow: /admin/
+Disallow: /api/
+
+# Allow crawling of images
+Allow: /images/

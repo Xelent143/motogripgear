@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MotoGrip Gear | Premium Leather Motorcycle Apparel — Customize in 3D</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --brand-accent: #8B7355;
+      --surface-base: #1A1A1A;
+      --surface-dark: #1F1F1F;
+      --surface-muted: #2A2A2A;
+      --surface-light: #F5F3F0;
+      --text-light: #B8B0A8;
+      --text-secondary: #7A7268;
+      --oxblood: #2D1B1F;
+      --success: #4CAF50;
+      --error: #E53935;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--surface-dark);
+      color: var(--surface-light);
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    a { text-decoration: none; color: inherit; }
+
+    /* ── Navbar ─────────────────────────────────────── */
+    .navbar {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      background: rgba(26,26,26,0.95);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(139,115,85,0.15);
+      padding: 0 2rem;
+      height: 64px;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .nav-logo {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800; font-size: 1.25rem;
+      color: var(--surface-light);
+      letter-spacing: -0.5px;
+    }
+    .nav-logo span { color: var(--brand-accent); }
+    .nav-links { display: flex; gap: 2rem; align-items: center; }
+    .nav-links a {
+      font-size: 0.875rem; font-weight: 500;
+      color: var(--text-light);
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--brand-accent); }
+    .nav-cta {
+      background: var(--brand-accent) !important;
+      color: #fff !important;
+      padding: 0.5rem 1.25rem;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 0.8rem;
+      transition: opacity 0.2s;
+    }
+    .nav-cta:hover { opacity: 0.9; }
+
+    /* ── Hero ───────────────────────────────────────── */
+    .hero {
+      position: relative;
+      min-height: 90vh;
+      background: var(--surface-base);
+      display: flex; align-items: center; justify-content: center;
+      overflow: hidden;
+      padding-top: 64px;
+    }
+    .hero-glow {
+      position: absolute; top: -100px; right: -100px;
+      width: 500px; height: 500px;
+      background: radial-gradient(circle, rgba(139,115,85,0.25) 0%, transparent 70%);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+    .hero-glow-2 {
+      position: absolute; bottom: -150px; left: -100px;
+      width: 400px; height: 400px;
+      background: radial-gradient(circle, rgba(45,27,31,0.4) 0%, transparent 70%);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+    .hero-content {
+      position: relative; z-index: 2;
+      max-width: 800px; margin: 0 auto;
+      padding: 4rem 2rem; text-align: center;
+    }
+    .hero h1 {
+      font-size: clamp(2.25rem, 5vw, 3.75rem);
+      font-weight: 800; line-height: 1.1;
+      margin-bottom: 1.5rem;
+      color: var(--surface-light);
+    }
+    .hero h1 em {
+      font-style: normal;
+      color: var(--brand-accent);
+    }
+    .hero p {
+      font-size: 1.15rem; color: var(--text-light);
+      max-width: 620px; margin: 0 auto 2.5rem;
+      line-height: 1.7;
+    }
+    .hero-buttons { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+
+    /* ── Buttons ────────────────────────────────────── */
+    .btn-primary {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      background: var(--brand-accent);
+      color: #fff; padding: 1rem 2rem;
+      border-radius: 8px; font-weight: 700;
+      font-size: 1rem; border: none; cursor: pointer;
+      transition: all 0.2s;
+      font-family: 'Montserrat', sans-serif;
+    }
+    .btn-primary:hover { filter: brightness(1.1); transform: translateY(-1px); }
+    .btn-outline {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      background: transparent;
+      color: var(--brand-accent);
+      padding: 1rem 2rem;
+      border: 2px solid var(--brand-accent);
+      border-radius: 8px; font-weight: 700;
+      font-size: 1rem; cursor: pointer;
+      transition: all 0.2s;
+      font-family: 'Montserrat', sans-serif;
+    }
+    .btn-outline:hover { background: var(--brand-accent); color: #fff; }
+
+    /* ── Sections ───────────────────────────────────── */
+    .section {
+      padding: 5rem 2rem;
+    }
+    .section-dark { background: var(--surface-base); }
+    .section-muted { background: var(--surface-muted); }
+    .section-title {
+      font-size: clamp(1.75rem, 3vw, 2.5rem);
+      font-weight: 700; text-align: center;
+      margin-bottom: 3.5rem;
+      color: var(--surface-light);
+    }
+    .container { max-width: 1200px; margin: 0 auto; }
+    .container-sm { max-width: 900px; margin: 0 auto; }
+
+    /* ── Trust Badges ──────────────────────────────── */
+    .badges-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.25rem;
+    }
+    .badge-card {
+      background: var(--surface-base);
+      border: 1px solid rgba(139,115,85,0.2);
+      border-radius: 12px;
+      padding: 1.75rem;
+      transition: border-color 0.3s, transform 0.3s;
+    }
+    .badge-card:hover { border-color: rgba(139,115,85,0.5); transform: translateY(-3px); }
+    .badge-icon {
+      width: 48px; height: 48px;
+      background: rgba(139,115,85,0.15);
+      border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      margin-bottom: 1rem;
+      color: var(--brand-accent);
+      font-size: 1.25rem;
+    }
+    .badge-card h3 {
+      font-size: 1.1rem; font-weight: 700;
+      color: var(--surface-light);
+      margin-bottom: 0.5rem;
+    }
+    .badge-card p {
+      font-size: 0.875rem; color: var(--text-light);
+      line-height: 1.6;
+    }
+
+    /* ── Categories Grid ───────────────────────────── */
+    .cat-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.25rem;
+    }
+    .cat-card {
+      background: var(--surface-muted);
+      border: 1px solid rgba(139,115,85,0.2);
+      border-radius: 12px;
+      padding: 1.75rem;
+      transition: all 0.3s;
+      cursor: pointer;
+      display: flex; flex-direction: column;
+    }
+    .cat-card:hover {
+      border-color: rgba(139,115,85,0.5);
+      background: rgba(139,115,85,0.05);
+    }
+    .cat-card h3 {
+      font-size: 1.15rem; font-weight: 700;
+      color: var(--surface-light);
+      margin-bottom: 0.5rem;
+      transition: color 0.3s;
+    }
+    .cat-card:hover h3 { color: var(--brand-accent); }
+    .cat-card p {
+      font-size: 0.875rem; color: var(--text-light);
+      line-height: 1.6; flex: 1;
+      margin-bottom: 1rem;
+    }
+    .cat-footer {
+      display: flex; justify-content: space-between; align-items: center;
+      padding-top: 1rem;
+      border-top: 1px solid rgba(139,115,85,0.1);
+    }
+    .cat-footer span { font-size: 0.75rem; color: var(--text-light); }
+    .cat-footer .arrow {
+      color: var(--brand-accent); font-size: 1.2rem;
+      transition: transform 0.3s;
+    }
+    .cat-card:hover .arrow { transform: translateX(4px); }
+
+    /* ── 3D Customizer Teaser ──────────────────────── */
+    .teaser-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: center;
+    }
+    @media (max-width: 768px) {
+      .teaser-grid { grid-template-columns: 1fr; }
+    }
+    .teaser-text h2 {
+      font-size: clamp(1.5rem, 3vw, 2.25rem);
+      font-weight: 700;
+      color: var(--surface-light);
+      margin-bottom: 1.25rem;
+      line-height: 1.2;
+    }
+    .teaser-text > p {
+      font-size: 1.05rem; color: var(--text-light);
+      line-height: 1.7; margin-bottom: 2rem;
+    }
+    .benefit-list { list-style: none; margin-bottom: 2rem; }
+    .benefit-list li {
+      display: flex; align-items: flex-start; gap: 0.75rem;
+      margin-bottom: 0.75rem;
+      color: var(--text-light); font-size: 0.95rem;
+    }
+    .benefit-list .check { color: var(--brand-accent); font-weight: 700; margin-top: 2px; }
+    .teaser-visual {
+      background: var(--surface-base);
+      border: 2px solid rgba(139,115,85,0.3);
+      border-radius: 16px;
+      height: 380px;
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .teaser-visual::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: linear-gradient(135deg, rgba(139,115,85,0.08), transparent 60%);
+    }
+    .teaser-visual .icon-3d {
+      font-size: 3rem; margin-bottom: 1rem;
+      opacity: 0.6;
+    }
+    .teaser-visual p { color: var(--text-light); font-size: 0.9rem; }
+    .teaser-visual .sub { color: var(--text-secondary); font-size: 0.8rem; margin-top: 0.25rem; }
+
+    /* ── Brand Story ───────────────────────────────── */
+    .story-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: center;
+    }
+    @media (max-width: 768px) {
+      .story-grid { grid-template-columns: 1fr; }
+    }
+    .story-image {
+      background: var(--surface-base);
+      border: 2px solid rgba(139,115,85,0.3);
+      border-radius: 16px;
+      height: 340px;
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .story-image::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: linear-gradient(135deg, rgba(45,27,31,0.15), transparent 60%);
+    }
+    .story-text h2 {
+      font-size: clamp(1.5rem, 3vw, 2.25rem);
+      font-weight: 700;
+      color: var(--surface-light);
+      margin-bottom: 1.5rem;
+      line-height: 1.2;
+    }
+    .story-text p {
+      font-size: 0.95rem; color: var(--text-light);
+      line-height: 1.7; margin-bottom: 1.25rem;
+    }
+
+    /* ── Testimonials ──────────────────────────────── */
+    .testi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.25rem;
+    }
+    .testi-card {
+      background: var(--surface-muted);
+      border: 1px solid rgba(139,115,85,0.2);
+      border-radius: 12px;
+      padding: 1.75rem;
+      transition: border-color 0.3s;
+    }
+    .testi-card:hover { border-color: rgba(139,115,85,0.5); }
+    .testi-stars { color: var(--brand-accent); margin-bottom: 1rem; font-size: 0.9rem; letter-spacing: 2px; }
+    .testi-card blockquote {
+      font-style: italic; color: var(--text-light);
+      line-height: 1.6; margin-bottom: 1.25rem;
+      font-size: 0.9rem;
+    }
+    .testi-author {
+      border-top: 1px solid rgba(139,115,85,0.1);
+      padding-top: 1rem;
+    }
+    .testi-author strong {
+      color: var(--surface-light); display: block;
+      margin-bottom: 0.15rem; font-size: 0.9rem;
+    }
+    .testi-author span { color: var(--text-light); font-size: 0.8rem; }
+
+    /* ── Newsletter ────────────────────────────────── */
+    .newsletter { text-align: center; }
+    .newsletter h2 {
+      font-size: clamp(1.5rem, 3vw, 2.25rem);
+      font-weight: 700;
+      color: var(--surface-light);
+      margin-bottom: 1rem;
+    }
+    .newsletter > p {
+      font-size: 1.05rem; color: var(--text-light);
+      margin-bottom: 2rem; line-height: 1.6;
+    }
+    .newsletter-form {
+      display: flex; gap: 0.75rem;
+      max-width: 460px; margin: 0 auto;
+      flex-wrap: wrap; justify-content: center;
+    }
+    .newsletter-form input {
+      flex: 1; min-width: 200px;
+      padding: 0.85rem 1.25rem;
+      background: var(--surface-base);
+      border: 1px solid rgba(139,115,85,0.2);
+      border-radius: 8px;
+      color: var(--surface-light);
+      font-size: 0.95rem;
+      font-family: 'Inter', sans-serif;
+      outline: none;
+      transition: border-color 0.3s;
+    }
+    .newsletter-form input::placeholder { color: var(--text-secondary); }
+    .newsletter-form input:focus { border-color: var(--brand-accent); }
+    .newsletter-form button {
+      padding: 0.85rem 1.75rem;
+      background: var(--brand-accent);
+      color: #fff; border: none;
+      border-radius: 8px;
+      font-weight: 700; font-size: 0.95rem;
+      cursor: pointer;
+      font-family: 'Montserrat', sans-serif;
+      transition: filter 0.2s;
+    }
+    .newsletter-form button:hover { filter: brightness(1.1); }
+
+    /* ── Footer ─────────────────────────────────────── */
+    .footer {
+      background: var(--surface-base);
+      border-top: 1px solid rgba(139,115,85,0.15);
+      padding: 3rem 2rem 2rem;
+    }
+    .footer-grid {
+      max-width: 1200px; margin: 0 auto;
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 2rem;
+    }
+    @media (max-width: 768px) {
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+    .footer-brand h3 {
+      font-size: 1.25rem; font-weight: 800;
+      margin-bottom: 0.75rem;
+    }
+    .footer-brand h3 span { color: var(--brand-accent); }
+    .footer-brand p {
+      font-size: 0.85rem; color: var(--text-light);
+      line-height: 1.6;
+    }
+    .footer-col h4 {
+      font-size: 0.85rem; font-weight: 700;
+      color: var(--surface-light);
+      margin-bottom: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+    .footer-col a {
+      display: block;
+      font-size: 0.85rem; color: var(--text-light);
+      margin-bottom: 0.6rem;
+      transition: color 0.2s;
+    }
+    .footer-col a:hover { color: var(--brand-accent); }
+    .footer-bottom {
+      max-width: 1200px; margin: 2rem auto 0;
+      padding-top: 1.5rem;
+      border-top: 1px solid rgba(139,115,85,0.1);
+      display: flex; justify-content: space-between;
+      flex-wrap: wrap; gap: 1rem;
+      font-size: 0.8rem; color: var(--text-secondary);
+    }
+
+    /* ── Stats Bar ──────────────────────────────────── */
+    .stats-bar {
+      display: flex; justify-content: center; gap: 3rem;
+      flex-wrap: wrap;
+      padding: 2rem;
+      background: rgba(139,115,85,0.06);
+      border-top: 1px solid rgba(139,115,85,0.1);
+      border-bottom: 1px solid rgba(139,115,85,0.1);
+    }
+    .stat { text-align: center; }
+    .stat-num {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 2rem; font-weight: 800;
+      color: var(--brand-accent);
+    }
+    .stat-label {
+      font-size: 0.8rem; color: var(--text-light);
+      margin-top: 0.25rem;
+    }
+
+    /* ── Preview Banner ─────────────────────────────── */
+    .preview-banner {
+      position: fixed; bottom: 0; left: 0; right: 0;
+      background: var(--brand-accent);
+      color: #fff;
+      text-align: center;
+      padding: 0.6rem;
+      font-size: 0.8rem;
+      font-weight: 600;
+      z-index: 200;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    /* ── Scroll animations ─────────────────────────── */
+    .fade-up {
+      opacity: 0; transform: translateY(30px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    .fade-up.visible {
+      opacity: 1; transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+<!-- Preview Banner -->
+<div class="preview-banner">
+  PREVIEW — MotoGrip Gear Homepage | Images & backend not connected yet
+</div>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <div class="nav-logo">Moto<span>Grip</span> Gear</div>
+  <div class="nav-links">
+    <a href="#">Shop</a>
+    <a href="#">Customize 3D</a>
+    <a href="#">About</a>
+    <a href="#">Blog</a>
+    <a href="#">Contact</a>
+    <a href="#" class="nav-cta">Start Customizing</a>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+  <div class="hero-glow"></div>
+  <div class="hero-glow-2"></div>
+  <div class="hero-content">
+    <h1>Design Your Dream<br>Leather Jacket <em>in 3D</em></h1>
+    <p>The only motorcycle leather store where you customize before you buy. Premium craftsmanship meets cutting-edge technology.</p>
+    <div class="hero-buttons">
+      <a href="#" class="btn-primary">
+        Start 3D Customizer
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </a>
+      <a href="#" class="btn-outline">Explore Our Shop</a>
+    </div>
+  </div>
+</section>
+
+<!-- Stats Bar -->
+<div class="stats-bar">
+  <div class="stat">
+    <div class="stat-num">13+</div>
+    <div class="stat-label">Years of Craftsmanship</div>
+  </div>
+  <div class="stat">
+    <div class="stat-num">400+</div>
+    <div class="stat-label">Premium Products</div>
+  </div>
+  <div class="stat">
+    <div class="stat-num">6+</div>
+    <div class="stat-label">Countries Served</div>
+  </div>
+  <div class="stat">
+    <div class="stat-num">100%</div>
+    <div class="stat-label">Genuine Leather</div>
+  </div>
+</div>
+
+<!-- Trust Badges -->
+<section class="section section-muted">
+  <div class="container">
+    <h2 class="section-title fade-up">Why MotoGrip Stands Apart</h2>
+    <div class="badges-grid">
+      <div class="badge-card fade-up">
+        <div class="badge-icon">🛡️</div>
+        <h3>Heritage</h3>
+        <p>Founded 2011 in Sialkot, Pakistan's leather manufacturing capital. 15 years of proven craftsmanship.</p>
+      </div>
+      <div class="badge-card fade-up">
+        <div class="badge-icon">🌍</div>
+        <h3>Global Reach</h3>
+        <p>Serving riders on 3 continents. Physical stores in USA, UK, and Europe. Direct relationships, zero intermediaries.</p>
+      </div>
+      <div class="badge-card fade-up">
+        <div class="badge-icon">📦</div>
+        <h3>400+ Products</h3>
+        <p>Men's, women's, kids, limited edition. Every piece customizable in 3D.</p>
+      </div>
+      <div class="badge-card fade-up">
+        <div class="badge-icon">⚡</div>
+        <h3>Innovation</h3>
+        <p>The only 3D leather jacket configurator in the industry. See your design before buying.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Featured Categories -->
+<section class="section section-dark">
+  <div class="container">
+    <h2 class="section-title fade-up">Shop by Style</h2>
+    <div class="cat-grid">
+      <div class="cat-card fade-up">
+        <h3>Men's Leather Jackets</h3>
+        <p>Premium cuts for every riding style. Full-grain cowhide, hand-stitched details, lifetime durability.</p>
+        <div class="cat-footer">
+          <span>200 products</span>
+          <span class="arrow">→</span>
+        </div>
+      </div>
+      <div class="cat-card fade-up">
+        <h3>Women's Leather Jackets</h3>
+        <p>Tailored fits for women riders. Same premium materials, engineered for comfort and movement.</p>
+        <div class="cat-footer">
+          <span>97 products</span>
+          <span class="arrow">→</span>
+        </div>
+      </div>
+      <div class="cat-card fade-up">
+        <h3>Limited Edition</h3>
+        <p>Exclusive designs and rare hair-on cow leather. Distinctive finishes, collector-worthy quality.</p>
+        <div class="cat-footer">
+          <span>60 products</span>
+          <span class="arrow">→</span>
+        </div>
+      </div>
+      <div class="cat-card fade-up">
+        <h3>Kids Gear</h3>
+        <p>Premium leather apparel for young riders. Built tough, sized right, designed to last.</p>
+        <div class="cat-footer">
+          <span>Premium selection</span>
+          <span class="arrow">→</span>
+        </div>
+      </div>
+      <div class="cat-card fade-up">
+        <h3>Vests & Chaps</h3>
+        <p>Layering essentials and protection pieces. Worn solo or paired with jackets.</p>
+        <div class="cat-footer">
+          <span>Essential gear</span>
+          <span class="arrow">→</span>
+        </div>
+      </div>
+      <div class="cat-card fade-up">
+        <h3>Bags & Accessories</h3>
+        <p>Leather bags, belts, and rider essentials. Same premium standards as our jackets.</p>
+        <div class="cat-footer">
+          <span>Complete collection</span>
+          <span class="arrow">→</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3D Customizer Teaser -->
+<section class="section section-muted">
+  <div class="container">
+    <div class="teaser-grid">
+      <div class="teaser-text fade-up">
+        <h2>Customize Your Jacket in 3D — Interactive, Instant, Immersive</h2>
+        <p>See your custom leather jacket before you buy. Change colors, materials, patches, and hardware in real-time. No surprises, complete control.</p>
+        <ul class="benefit-list">
+          <li><span class="check">✓</span> Real-time 3D preview — rotate, zoom, inspect every stitch</li>
+          <li><span class="check">✓</span> Unlimited customization — colors, materials, patches, zippers, hardware</li>
+          <li><span class="check">✓</span> Instant feedback — see your design change as you design it</li>
+          <li><span class="check">✓</span> No surprises — order with complete confidence</li>
+        </ul>
+        <a href="#" class="btn-primary">
+          Try the 3D Customizer Now
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+      </div>
+      <div class="teaser-visual fade-up">
+        <div class="icon-3d">🧥</div>
+        <p>3D Customizer Preview</p>
+        <p class="sub">[Interactive Three.js Model]</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Brand Story -->
+<section class="section section-muted">
+  <div class="container">
+    <div class="story-grid">
+      <div class="story-image fade-up">
+        <div style="text-align:center; position:relative; z-index:1;">
+          <p style="color:var(--text-light); margin-bottom:0.25rem;">Sialkot Workshop Heritage</p>
+          <p style="color:var(--text-secondary); font-size:0.8rem;">[Brand Story Image]</p>
+        </div>
+      </div>
+      <div class="story-text fade-up">
+        <h2>15 Years of Leather Craftsmanship, Now Across 3 Continents</h2>
+        <p>Born in Sialkot, Pakistan — the leather manufacturing capital of the world — MotoGrip Gear started with a simple vision: create premium motorcycle jackets built to last decades, not seasons.</p>
+        <p>Since 2011, we've been perfecting our craft using full-grain Pakistani cowhide, Japanese YKK hardware, and hand-stitched construction techniques passed down through generations of Sialkot artisans.</p>
+        <p>Today, we serve premium riders across the USA, UK, and Europe. Our physical stores in New York, Los Angeles, London, Manchester, Berlin, and Amsterdam make MotoGrip accessible on three continents.</p>
+        <a href="#" class="btn-outline" style="margin-top:0.5rem;">Read Our Full Story</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="section section-dark">
+  <div class="container">
+    <h2 class="section-title fade-up">What Riders Are Saying</h2>
+    <div class="testi-grid">
+      <div class="testi-card fade-up">
+        <div class="testi-stars">★★★★★</div>
+        <blockquote>"Never seen a 3D customizer like this. I could visualize exactly what my jacket would look like before ordering. It arrived in perfect condition. That's premium."</blockquote>
+        <div class="testi-author">
+          <strong>— Marcus T.</strong>
+          <span>New York, USA</span>
+        </div>
+      </div>
+      <div class="testi-card fade-up">
+        <div class="testi-stars">★★★★★</div>
+        <blockquote>"I was skeptical of an online-first leather brand, but the quality matches heritage brands I've worn for years. Hand-stitching on mine is incredible."</blockquote>
+        <div class="testi-author">
+          <strong>— Sarah M.</strong>
+          <span>Manchester, UK</span>
+        </div>
+      </div>
+      <div class="testi-card fade-up">
+        <div class="testi-stars">★★★★★</div>
+        <blockquote>"Ordered the kids' jacket for my 10-year-old. The fit is perfect, the leather feels premium, and he actually wants to wear it. Worth every penny."</blockquote>
+        <div class="testi-author">
+          <strong>— James K.</strong>
+          <span>Los Angeles, USA</span>
+        </div>
+      </div>
+      <div class="testi-card fade-up">
+        <div class="testi-stars">★★★★★</div>
+        <blockquote>"As someone who designs custom gear for a living, I was impressed by the 3D interface. It's intuitive, fast, and doesn't oversimplify. Best in class."</blockquote>
+        <div class="testi-author">
+          <strong>— Eva N.</strong>
+          <span>Berlin, Germany</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Newsletter -->
+<section class="section section-muted">
+  <div class="container-sm newsletter fade-up">
+    <h2>Stay Updated on Leather Care Tips & Exclusive Designs</h2>
+    <p>Join 500+ riders getting weekly guides, new product announcements, and customization inspiration. No spam. Unsubscribe anytime.</p>
+    <div class="newsletter-form">
+      <input type="email" placeholder="Enter your email" />
+      <button>Subscribe</button>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <h3>Moto<span>Grip</span> Gear</h3>
+      <p>Premium leather motorcycle apparel crafted in Sialkot since 2011. The only store where you customize your jacket in 3D before buying.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Shop</h4>
+      <a href="#">Men's Jackets</a>
+      <a href="#">Women's Jackets</a>
+      <a href="#">Kids Gear</a>
+      <a href="#">Limited Edition</a>
+      <a href="#">Bags & Accessories</a>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <a href="#">About Us</a>
+      <a href="#">Our Story</a>
+      <a href="#">Blog</a>
+      <a href="#">Contact</a>
+      <a href="#">Store Locator</a>
+    </div>
+    <div class="footer-col">
+      <h4>Support</h4>
+      <a href="#">Shipping & Returns</a>
+      <a href="#">Size Guide</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+      <a href="#">FAQ</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; 2026 MotoGrip Gear. All rights reserved. Sialkot, Pakistan.</span>
+    <span>Premium Leather Motorcycle Apparel</span>
+  </div>
+</footer>
+
+<!-- Spacer for fixed banner -->
+<div style="height: 36px;"></div>
+
+<!-- Scroll Animation Script -->
+<script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>

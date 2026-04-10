@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <!-- CATEGORY HERO IMAGES -->
+  <url>
+    <loc>https://motogripgear.com/shop/mens/</loc>
+    <image:image>
+      <image:loc>https://motogripgear.com/images/category/mens-hero.webp</image:loc>
+      <image:title>Men's Leather Jackets Collection</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://motogripgear.com/shop/womens/</loc>
+    <image:image>
+      <image:loc>https://motogripgear.com/images/category/womens-hero.webp</image:loc>
+      <image:title>Women's Leather Jackets Collection</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://motogripgear.com/shop/kids/</loc>
+    <image:image>
+      <image:loc>https://motogripgear.com/images/category/kids-hero.webp</image:loc>
+      <image:title>Kids Leather Jackets Collection</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://motogripgear.com/shop/vests/</loc>
+    <image:image>
+      <image:loc>https://motogripgear.com/images/category/vests-hero.webp</image:loc>
+      <image:title>Leather Vests and Chaps Collection</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://motogripgear.com/shop/limited/</loc>
+    <image:image>
+      <image:loc>https://motogripgear.com/images/category/limited-hero.webp</image:loc>
+      <image:title>Limited Edition Leather Jackets</image:title>
+    </image:image>
+  </url>
+
+  <!-- GEO PAGE IMAGES -->
+  <url>
+    <loc>https://motogripgear.com/geo/london/</loc>
+    <image:image>
+      <image:loc>https://motogripgear.com/images/geo/london-hero.webp</image:loc>
+      <image:title>Premium Leather Jackets for London Riders</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://motogripgear.com/geo/manchester/</loc>
+    <image:image>
+      <image:loc>https://motogripgear.com/images/geo/manchester-hero.webp</image:loc>
+      <image:title>Premium Leather Jackets for Manchester Riders</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://motogripgear.com/geo/newyork/</loc>
+    <image:image>
+      <image:loc>https://motogripgear.com/images/geo/newyork-hero.webp</image:loc>
+      <image:title>Premium Leather Jackets for NYC Riders</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://motogripgear.com/geo/losangeles/</loc>
+    <image:image>
+      <image:loc>https://motogripgear.com/images/geo/losangeles-hero.webp</image:loc>
+      <image:title>Premium Leather Jackets for LA Riders</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://motogripgear.com/geo/berlin/</loc>
+    <image:image>
+      <image:loc>https://motogripgear.com/images/geo/berlin-hero.webp</image:loc>
+      <image:title>Premium Lederjacke for Berlin Riders</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://motogripgear.com/geo/amsterdam/</loc>
+    <image:image>
+      <image:loc>https://motogripgear.com/images/geo/amsterdam-hero.webp</image:loc>
+      <image:title>Premium Leren Motorfiets Jas for Amsterdam Riders</image:title>
+    </image:image>
+  </url>
+
+  <!-- Add all product images from database -->
+  <!-- Total expected: 1,200-1,500 image URLs (2-3 per product) -->
+
+</urlset>
