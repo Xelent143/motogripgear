@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <!-- PLACEHOLDER: Products will be generated dynamically from database -->
+  <!-- Example product entry structure: -->
+  <url>
+    <loc>https://motogripgear.com/shop/mens/black-classic-biker/</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://motogripgear.com/images/products/black-classic-biker-1.webp</image:loc>
+      <image:title>Black Classic Biker Jacket</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://motogripgear.com/images/products/black-classic-biker-2.webp</image:loc>
+      <image:title>Detail Shot - Stitching</image:title>
+    </image:image>
+  </url>
+
+  <!-- Add all products from database query: SELECT * FROM products -->
+  <!-- Total expected: 400-500 product URLs -->
+
+</urlset>
